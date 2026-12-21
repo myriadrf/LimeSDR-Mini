@@ -1,0 +1,22 @@
+# General
+*.DS_Store
+Thumbs.db
+*.swp
+~*
+*~
+
+# Python & Node.js
+venv/
+__pycache__
+node_modules/
+package-lock.json
+
+# Sphinx
+_build
+
+# Altium Designer files in /hardware folder
+/hardware/**/History/
+/hardware/**/__Previews/
+/hardware/**/*.$$$
+/hardware/**/*.PrjPcb.Zip
+/hardware/**/*.log
